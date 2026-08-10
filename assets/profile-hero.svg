@@ -1,0 +1,35 @@
+<svg width="1440" height="480" viewBox="0 0 1440 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="50" y1="20" x2="1390" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#061C1A"/><stop offset="0.52" stop-color="#0A101A"/><stop offset="1" stop-color="#251638"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#62E6B0"/><stop offset="1" stop-color="#A77CFF"/></linearGradient>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="55"/></filter>
+  </defs>
+  <rect width="1440" height="480" rx="34" fill="url(#bg)"/>
+  <circle cx="120" cy="90" r="130" fill="#56DDA7" fill-opacity=".16" filter="url(#blur)"/>
+  <circle cx="1310" cy="390" r="170" fill="#9E71FF" fill-opacity=".18" filter="url(#blur)"/>
+  <g opacity=".2" stroke="#AFC3BD">
+    <path d="M80 82H410M80 124H350M80 166H300"/><path d="M1110 320H1360M1170 362H1360M1220 404H1360"/>
+  </g>
+  <g transform="translate(115 184)">
+    <circle cx="62" cy="62" r="58" stroke="url(#accent)" stroke-width="8"/>
+    <circle cx="62" cy="62" r="25" stroke="white" stroke-opacity=".85" stroke-width="6"/>
+    <path d="M62 4L85 39L120 43M120 43L91 69L100 105M100 105L62 86L24 105M24 105L33 69L4 43M4 43L39 39L62 4" stroke="white" stroke-opacity=".48" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <text x="290" y="205" fill="white" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="65" font-weight="800">憨憨哈</text>
+  <text x="294" y="258" fill="#BAC9C4" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="27">PHOTOGRAPHER  ×  MAKER  ×  OPEN SOURCE</text>
+  <text x="294" y="312" fill="#8FE5B7" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="600">用镜头观察世界，用代码解决一点真实问题。</text>
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="17" font-weight="700">
+    <rect x="294" y="352" width="136" height="42" rx="21" fill="#64DFAC" fill-opacity=".12" stroke="#64DFAC" stroke-opacity=".35"/><text x="362" y="379" text-anchor="middle" fill="#8DE6B7">Photography</text>
+    <rect x="444" y="352" width="104" height="42" rx="21" fill="#72BFFF" fill-opacity=".1" stroke="#72BFFF" stroke-opacity=".3"/><text x="496" y="379" text-anchor="middle" fill="#8CCBFF">Flutter</text>
+    <rect x="562" y="352" width="104" height="42" rx="21" fill="#A77CFF" fill-opacity=".1" stroke="#A77CFF" stroke-opacity=".3"/><text x="614" y="379" text-anchor="middle" fill="#BDA1FF">Python</text>
+  </g>
+  <g transform="translate(1070 130)" opacity=".8">
+    <rect x="0" y="0" width="230" height="170" rx="25" fill="white" fill-opacity=".05" stroke="white" stroke-opacity=".12"/>
+    <circle cx="115" cy="85" r="49" stroke="#78E1B2" stroke-width="3"/>
+    <circle cx="115" cy="85" r="27" stroke="#A98AFF" stroke-width="3"/>
+    <circle cx="115" cy="85" r="7" fill="white"/>
+    <path d="M115 36L136 61L164 58M164 58L151 88L166 113M166 113L133 112L115 136M115 136L97 112L64 113M64 113L79 88L66 58M66 58L94 61L115 36" stroke="white" stroke-opacity=".55" stroke-width="2"/>
+  </g>
+</svg>

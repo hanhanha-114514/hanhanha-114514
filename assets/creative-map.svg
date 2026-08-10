@@ -1,0 +1,14 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1717"/><stop offset="1" stop-color="#12101B"/></linearGradient></defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <text x="600" y="65" text-anchor="middle" fill="white" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="700">我的创造路径</text>
+  <path d="M280 205H480M720 205H920" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="3" stroke-dasharray="8 10"/>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <circle cx="190" cy="205" r="82" fill="#62E6B0" fill-opacity=".09" stroke="#62E6B0" stroke-opacity=".35"/>
+    <text x="190" y="197" text-anchor="middle" fill="#8BE7B8" font-size="25" font-weight="700">观察</text><text x="190" y="230" text-anchor="middle" fill="#AAB9B4" font-size="16">摄影 · 体验 · 发现问题</text>
+    <circle cx="600" cy="205" r="82" fill="#72BFFF" fill-opacity=".08" stroke="#72BFFF" stroke-opacity=".32"/>
+    <text x="600" y="197" text-anchor="middle" fill="#8CCBFF" font-size="25" font-weight="700">实验</text><text x="600" y="230" text-anchor="middle" fill="#AAB9B4" font-size="16">代码 · AI · 奇怪想法</text>
+    <circle cx="1010" cy="205" r="82" fill="#A77CFF" fill-opacity=".08" stroke="#A77CFF" stroke-opacity=".32"/>
+    <text x="1010" y="197" text-anchor="middle" fill="#BDA1FF" font-size="25" font-weight="700">分享</text><text x="1010" y="230" text-anchor="middle" fill="#AAB9B4" font-size="16">工具 · 开源 · 持续迭代</text>
+  </g>
+</svg>
