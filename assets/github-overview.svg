@@ -1,0 +1,20 @@
+<svg width="520" height="300" viewBox="0 0 520 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101A1B"/><stop offset="1" stop-color="#171321"/></linearGradient></defs>
+  <rect x="1" y="1" width="518" height="298" rx="24" fill="url(#bg)" stroke="#30363D" stroke-width="2"/>
+  <circle cx="54" cy="52" r="22" fill="#62E6B0" fill-opacity=".13"/>
+  <path d="M45 55L51 61L64 45" stroke="#78E3B4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="88" y="48" fill="#F0F3F6" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700">GitHub 创作概览</text>
+  <text x="88" y="72" fill="#8B949E" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13">hanhanha-114514 · open source journey</text>
+  <line x1="30" y1="98" x2="490" y2="98" stroke="#30363D"/>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="30" y="120" width="215" height="62" rx="15" fill="#62E6B0" fill-opacity=".08" stroke="#62E6B0" stroke-opacity=".18"/>
+    <text x="48" y="145" fill="#8B949E" font-size="13">公开仓库</text><text x="48" y="170" fill="#8FE5B7" font-size="25" font-weight="800">7</text><text x="78" y="169" fill="#C9D1D9" font-size="14">个持续记录</text>
+    <rect x="275" y="120" width="215" height="62" rx="15" fill="#72BFFF" fill-opacity=".07" stroke="#72BFFF" stroke-opacity=".18"/>
+    <text x="293" y="145" fill="#8B949E" font-size="13">重点项目</text><text x="293" y="170" fill="#8CCBFF" font-size="25" font-weight="800">2</text><text x="323" y="169" fill="#C9D1D9" font-size="14">个实用工具</text>
+    <rect x="30" y="198" width="215" height="62" rx="15" fill="#A77CFF" fill-opacity=".07" stroke="#A77CFF" stroke-opacity=".18"/>
+    <text x="48" y="223" fill="#8B949E" font-size="13">正式发行版</text><text x="48" y="248" fill="#BDA1FF" font-size="25" font-weight="800">1</text><text x="78" y="247" fill="#C9D1D9" font-size="14">个跨平台版本</text>
+    <rect x="275" y="198" width="215" height="62" rx="15" fill="#F5B95E" fill-opacity=".07" stroke="#F5B95E" stroke-opacity=".18"/>
+    <text x="293" y="223" fill="#8B949E" font-size="13">主要方向</text><text x="293" y="248" fill="#F5C77B" font-size="17" font-weight="800">Dart · Python</text>
+  </g>
+  <text x="490" y="284" text-anchor="end" fill="#6E7681" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">仓库内置卡片 · 不依赖第三方统计服务</text>
+</svg>
