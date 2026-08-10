@@ -1,0 +1,13 @@
+<svg width="1200" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="avatar" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78DDB0"/><stop offset="1" stop-color="#9A82F4"/></linearGradient></defs>
+  <rect x="2" y="2" width="1196" height="226" rx="34" fill="#FAFBFC" stroke="#E5E9EE" stroke-width="4"/>
+  <circle cx="110" cy="115" r="62" fill="url(#avatar)"/>
+  <circle cx="110" cy="115" r="31" stroke="white" stroke-width="6"/>
+  <path d="M110 53L132 86L170 88M170 88L141 115L149 153M149 153L110 134L71 153M71 153L79 115L50 88M50 88L88 86L110 53" stroke="white" stroke-opacity=".65" stroke-width="4" stroke-linejoin="round"/>
+  <text x="205" y="102" fill="#121820" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="43" font-weight="800">憨憨哈</text>
+  <text x="207" y="144" fill="#7A8592" font-family="Segoe UI, sans-serif" font-size="22">github.com/hanhanha-114514</text>
+  <rect x="590" y="82" width="132" height="58" rx="29" fill="#E5F8F0"/><text x="656" y="118" text-anchor="middle" fill="#18885F" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="19" font-weight="700">📷 摄影</text>
+  <rect x="738" y="82" width="132" height="58" rx="29" fill="#E8F3FF"/><text x="804" y="118" text-anchor="middle" fill="#2776B8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="19" font-weight="700">💻 数码</text>
+  <rect x="886" y="82" width="132" height="58" rx="29" fill="#F1EAFE"/><text x="952" y="118" text-anchor="middle" fill="#7245B4" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="19" font-weight="700">🧩 工具</text>
+  <rect x="1034" y="82" width="132" height="58" rx="29" fill="#FFF3DC"/><text x="1100" y="118" text-anchor="middle" fill="#A66B10" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="19" font-weight="700">🌱 开源</text>
+</svg>
