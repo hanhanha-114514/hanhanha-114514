@@ -24,7 +24,7 @@
     <td width="44%" valign="top">
       <h2>📊 GitHub 概览</h2>
       <p align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=hanhanha-114514&amp;show_icons=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=62E6B0&amp;icon_color=72BFFF&amp;text_color=8B949E&amp;locale=cn" alt="憨憨哈的 GitHub 统计" width="100%" />
+        <img src="assets/github-overview.svg" alt="憨憨哈的 GitHub 创作概览" width="100%" />
       </p>
     </td>
   </tr>
@@ -64,10 +64,6 @@
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&amp;logo=windows11&amp;logoColor=white" alt="Windows" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanhanha-114514&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=A77CFF&amp;text_color=8B949E&amp;locale=cn" alt="常用语言" width="45%" />
 </p>
 
 ## ☕ 支持我的创作
